@@ -19,7 +19,7 @@
       "id": "a2",
       "likes": 0,
       "platform": "facebook",
-      "posts": 7,
+      "posts": 8,
       "updated": "2027-01-02",
       "url": "https://www.facebook.com/Ecare.carbonara",
       "views": 18
@@ -31,7 +31,7 @@
       "id": "a3",
       "likes": 0,
       "platform": "threads",
-      "posts": 7,
+      "posts": 8,
       "updated": "2027-01-02",
       "url": "https://www.threads.com/@ecare.carbonara",
       "views": 5
@@ -234,7 +234,7 @@
       "brand": "ecare",
       "date": "2027-01-01",
       "id": "s4",
-      "status": "予定",
+      "status": "投稿済み",
       "theme": "新年のごあいさつ"
     },
     {
@@ -315,5 +315,5 @@
       "theme": "実写版ムービー v4"
     }
   ],
-  "updatedAt": "2027-01-02 10:27"
+  "updatedAt": "2027-01-02 10:30"
 }
